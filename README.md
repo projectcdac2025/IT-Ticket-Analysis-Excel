@@ -37,7 +37,7 @@ The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016
 4. Monitor performance using monthly KPI dashboards.
 
 ## Project Files
-- Excel workbook containing data analysis and dashboard.
+- Excel workbook containing data analysis and dashboard. <a href="https://github.com/projectcdac2025/IT-Ticket-Analysis-Excel/blob/main/Template%20(IT%20Tickets).xlsx"> Excel File Link </a>
 - Project documentation.
 - Presentation summarizing findings and recommendations.
 
