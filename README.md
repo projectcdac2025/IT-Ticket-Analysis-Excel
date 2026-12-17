@@ -5,6 +5,7 @@ This project analyzes IT support ticket data using Microsoft Excel to identify t
 
 The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016–2020).
 
+
 ## Objectives
 - Analyze ticket volume trends.
 - Evaluate IT agent performance.
@@ -38,8 +39,8 @@ The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016
 
 ## Project Files
 - Excel workbook containing data analysis and dashboard. <a href="https://github.com/projectcdac2025/IT-Ticket-Analysis-Excel/blob/main/Template%20(IT%20Tickets).xlsx"> Excel File Link </a>
-- Project documentation.
-- Presentation summarizing findings and recommendations.
+- Project documentation. <a href="https://github.com/projectcdac2025/IT-Ticket-Analysis-Excel/blob/main/Doc%20Template%20(IT%20Tickets).docx"> Documentation Link </a>
+- Presentation summarizing findings and recommendations. <a href="https://github.com/projectcdac2025/IT-Ticket-Analysis-Excel/blob/main/IT%20Ticket%20Analysis.pptx"> Presentation Link</a>
 
 ## Author
 Nikhil Pandey
