@@ -5,6 +5,8 @@ This project analyzes IT support ticket data using Microsoft Excel to identify t
 
 The analysis covers 97,498 IT tickets handled by 50 agents over five years (2016–2020).
 
+<img width="567" height="373" alt="Dashboard" src="https://github.com/user-attachments/assets/dac4f6f8-8a93-449c-abf9-861969dd1a74" />
+
 
 ## Objectives
 - Analyze ticket volume trends.
